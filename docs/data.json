@@ -1,34 +1,34 @@
 {
-  "as_of": "2026-12-11",
-  "generated": "2026-12-11T03:19:29.430695",
+  "as_of": "2026-12-12",
+  "generated": "2026-12-12T03:15:03.925891",
   "regime": {
-    "regime": "CRISIS",
-    "confidence": 0.9,
-    "reasoning": "The market shows severe short-term distress with an avg_ret_1d of -3.84 percent and zero positive returns across assets (pct_positive_1d at 0.0), indicating an extreme shock.",
-    "prompt_style": "crisis_focus"
+    "regime": "RISK_ON",
+    "confidence": 0.65,
+    "reasoning": "The 5-day average return is positive at 0.45 despite missing short-term return data, while the low max absolute z-score of 0.71 and zero oversold or overbought assets indicate a stable upward drift without panic or extreme euphoria.",
+    "prompt_style": "momentum_focus"
   },
   "evaluation": {
-    "score": 3.3,
+    "score": 3.0,
     "specificity": 4,
     "accuracy": 3,
-    "actionability": 3,
+    "actionability": 2,
     "verdict": "FLAG",
-    "critique": "The report fabricates a significant amount of external data (prices, 20-day returns, drawdown percentages) not present in the raw signal, while misinterpreting or miscalculating aggregates like the 1D average.",
-    "improvement": "Strictly anchor all commentary, prices, and metrics to the provided raw signal data table without inventing unverified macroeconomic or asset price figures."
+    "critique": "The report fabricates a Bitcoin 5-day return of +2.00% (the raw data shows NaN) and hallucinates 60-day drawdown figures completely absent from the dataset.",
+    "improvement": "Strictly cross-reference all quoted figures against the raw signal data, and omit metrics or tickers where values are returned as NaN instead of inventing narrative context."
   },
   "signals": [
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
       "sector": "Crypto",
-      "price": 46518.39,
+      "price": 47410.83,
       "ret_1d": null,
-      "ret_5d": 0.24,
-      "ret_20d": -22.59,
-      "ret_60d": -43.11,
+      "ret_5d": 0.02,
+      "ret_20d": -22.48,
+      "ret_60d": -42.94,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": -1.04
+      "cs_zscore": -0.71
     },
     {
       "ticker": "CL=F",
@@ -47,11 +47,11 @@
       "ticker": "D05.SI",
       "name": "DBS Group",
       "sector": "Asia",
-      "price": 62.7,
-      "ret_1d": -3.3,
+      "price": null,
+      "ret_1d": null,
       "ret_5d": null,
       "ret_20d": null,
-      "ret_60d": -14.22,
+      "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
       "cs_zscore": null
@@ -86,11 +86,11 @@
       "ticker": "ES3.SI",
       "name": "STI ETF (Singapore)",
       "sector": "Asia",
-      "price": 4.88,
+      "price": null,
       "ret_1d": null,
       "ret_5d": null,
       "ret_20d": null,
-      "ret_60d": -11.37,
+      "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
       "cs_zscore": null
@@ -99,14 +99,14 @@
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "sector": "Crypto",
-      "price": 1445.59,
+      "price": 1454.81,
       "ret_1d": null,
-      "ret_5d": 1.0,
-      "ret_20d": -14.07,
-      "ret_60d": -40.86,
+      "ret_5d": 0.88,
+      "ret_20d": -15.47,
+      "ret_60d": -41.73,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 0.95
+      "cs_zscore": 0.71
     },
     {
       "ticker": "GC=F",
@@ -151,11 +151,11 @@
       "ticker": "O39.SI",
       "name": "OCBC Bank",
       "sector": "Asia",
-      "price": 24.91,
-      "ret_1d": -4.38,
+      "price": null,
+      "ret_1d": null,
       "ret_5d": null,
       "ret_20d": null,
-      "ret_60d": -14.28,
+      "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
       "cs_zscore": null
@@ -190,14 +190,14 @@
       "ticker": "SOL-USD",
       "name": "Solana",
       "sector": "Crypto",
-      "price": 57.77,
+      "price": null,
       "ret_1d": null,
-      "ret_5d": -5.68,
-      "ret_20d": -17.72,
-      "ret_60d": -45.27,
+      "ret_5d": null,
+      "ret_20d": null,
+      "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 0.09
+      "cs_zscore": null
     },
     {
       "ticker": "SPY",

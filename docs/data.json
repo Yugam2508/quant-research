@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-30",
-  "generated": "2026-12-30T21:23:49.817799",
+  "as_of": "2026-12-31",
+  "generated": "2026-12-31T17:51:03.352103",
   "regime": {
     "regime": "RISK_OFF",
     "confidence": 0.85,
-    "reasoning": "Negative short-term returns (avg_ret_1d of -0.64% and 5d of -2.87%) combined with low positive breadth (10%) and elevated volatility (41.61) indicate defensive selling and capital flight.",
+    "reasoning": "Negative 1-day and 5-day average returns combined with a very low 15.0% positive return breadth indicate broad downward pressure. Elevated volatility of 43.36 and a max absolute z-score of 2.06 signal defensive market conditions.",
     "prompt_style": "defensive_focus"
   },
   "evaluation": {
@@ -13,35 +13,35 @@
     "accuracy": 10,
     "actionability": 7,
     "verdict": "PASS",
-    "critique": "The report accurately cites available figures and tickers from the dataset, but the text cuts off abruptly mid-sentence at the end.",
-    "improvement": "Ensure the report generation pipeline completes the text output rather than truncating at the cross-asset radar section."
+    "critique": "The report accurately mirrors the provided raw signal data with precise tickers and metrics, though the truncated ending slightly hurts usability.",
+    "improvement": "Ensure complete generation of all sections without text truncation in the cross-asset radar."
   },
   "signals": [
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
       "sector": "Crypto",
-      "price": 48439.82,
-      "ret_1d": 0.85,
-      "ret_5d": -2.84,
-      "ret_20d": 3.33,
-      "ret_60d": -37.44,
-      "vol_20d": 42.01,
-      "rsi_14": 65.68,
-      "cs_zscore": 0.53
+      "price": 49041.9,
+      "ret_1d": -1.79,
+      "ret_5d": -0.52,
+      "ret_20d": 4.5,
+      "ret_60d": -37.33,
+      "vol_20d": 44.72,
+      "rsi_14": 63.51,
+      "cs_zscore": 0.79
     },
     {
       "ticker": "CL=F",
       "name": "Crude Oil Futures",
       "sector": "Commodities",
-      "price": 77.07,
-      "ret_1d": -2.36,
+      "price": 80.94,
+      "ret_1d": 6.0,
       "ret_5d": null,
-      "ret_20d": -5.91,
+      "ret_20d": 4.84,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": -1.51
+      "cs_zscore": 0.88
     },
     {
       "ticker": "D05.SI",
@@ -60,27 +60,27 @@
       "ticker": "EEM",
       "name": "Emerging Markets ETF",
       "sector": "International",
-      "price": 56.37,
-      "ret_1d": -0.63,
+      "price": 56.2,
+      "ret_1d": -0.3,
       "ret_5d": null,
-      "ret_20d": 0.28,
+      "ret_20d": -0.54,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": -0.15
+      "cs_zscore": -0.62
     },
     {
       "ticker": "EFA",
       "name": "EAFE ETF",
       "sector": "International",
-      "price": 99.51,
-      "ret_1d": -0.39,
+      "price": 98.57,
+      "ret_1d": -0.95,
       "ret_5d": null,
-      "ret_20d": 1.65,
+      "ret_20d": 0.75,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 0.16
+      "cs_zscore": -0.26
     },
     {
       "ticker": "ES3.SI",
@@ -99,53 +99,53 @@
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "sector": "Crypto",
-      "price": 1559.08,
-      "ret_1d": 1.49,
-      "ret_5d": -1.81,
-      "ret_20d": 7.67,
-      "ret_60d": -30.79,
-      "vol_20d": 45.53,
-      "rsi_14": 70.0,
-      "cs_zscore": 1.48
+      "price": 1579.99,
+      "ret_1d": -0.91,
+      "ret_5d": 0.12,
+      "ret_20d": 9.07,
+      "ret_60d": -30.49,
+      "vol_20d": 47.22,
+      "rsi_14": 65.26,
+      "cs_zscore": 2.06
     },
     {
       "ticker": "GC=F",
       "name": "Gold Futures",
       "sector": "Commodities",
-      "price": 3532.4,
-      "ret_1d": -0.89,
+      "price": 3593.7,
+      "ret_1d": 1.7,
       "ret_5d": null,
-      "ret_20d": -5.7,
+      "ret_20d": -4.01,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": -1.46
+      "cs_zscore": -1.59
     },
     {
       "ticker": "HYG",
       "name": "High Yield ETF",
       "sector": "Fixed Income",
-      "price": null,
-      "ret_1d": null,
+      "price": 75.73,
+      "ret_1d": -0.46,
       "ret_5d": null,
-      "ret_20d": null,
+      "ret_20d": 0.04,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": null
+      "cs_zscore": -0.46
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000 ETF",
       "sector": "US Equity",
-      "price": 262.43,
-      "ret_1d": -1.56,
+      "price": 258.12,
+      "ret_1d": -1.65,
       "ret_5d": null,
-      "ret_20d": -0.24,
+      "ret_20d": -1.55,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": -0.26
+      "cs_zscore": -0.9
     },
     {
       "ticker": "O39.SI",
@@ -164,118 +164,118 @@
       "ticker": "QQQ",
       "name": "Nasdaq 100 ETF",
       "sector": "US Equity",
-      "price": 669.63,
-      "ret_1d": -0.75,
+      "price": 657.28,
+      "ret_1d": -1.85,
       "ret_5d": null,
-      "ret_20d": 6.04,
+      "ret_20d": 2.79,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 1.12
+      "cs_zscore": 0.31
     },
     {
       "ticker": "SI=F",
       "name": "Silver Futures",
       "sector": "Commodities",
-      "price": 40.57,
-      "ret_1d": -1.37,
+      "price": 42.77,
+      "ret_1d": 6.2,
       "ret_5d": null,
-      "ret_20d": -7.59,
+      "ret_20d": -1.21,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": -1.88
+      "cs_zscore": -0.81
     },
     {
       "ticker": "SOL-USD",
       "name": "Solana",
       "sector": "Crypto",
-      "price": 58.94,
-      "ret_1d": -0.57,
-      "ret_5d": -3.95,
-      "ret_20d": 1.83,
-      "ret_60d": -38.18,
-      "vol_20d": 37.3,
-      "rsi_14": 63.88,
-      "cs_zscore": 0.2
+      "price": 59.25,
+      "ret_1d": -1.85,
+      "ret_5d": -1.13,
+      "ret_20d": 3.45,
+      "ret_60d": -37.27,
+      "vol_20d": 38.15,
+      "rsi_14": 59.45,
+      "cs_zscore": 0.49
     },
     {
       "ticker": "SPY",
       "name": "S&P 500 ETF",
       "sector": "US Equity",
-      "price": 729.74,
-      "ret_1d": -0.89,
+      "price": 718.94,
+      "ret_1d": -1.46,
       "ret_5d": null,
-      "ret_20d": 4.07,
+      "ret_20d": 2.27,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 0.69
+      "cs_zscore": 0.16
     },
     {
       "ticker": "TLT",
       "name": "20Y Treasury ETF",
       "sector": "Fixed Income",
-      "price": 79.17,
-      "ret_1d": -0.35,
+      "price": 78.17,
+      "ret_1d": -1.27,
       "ret_5d": null,
-      "ret_20d": -2.52,
+      "ret_20d": -4.03,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": -0.76
+      "cs_zscore": -1.59
     },
     {
       "ticker": "XLE",
       "name": "Energy SPDR",
       "sector": "US Sector",
-      "price": 62.67,
-      "ret_1d": -0.7,
+      "price": 62.54,
+      "ret_1d": -0.21,
       "ret_5d": null,
-      "ret_20d": 2.1,
+      "ret_20d": 7.03,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 0.25
+      "cs_zscore": 1.49
     },
     {
       "ticker": "XLF",
       "name": "Financials SPDR",
       "sector": "US Sector",
-      "price": 55.43,
-      "ret_1d": -0.96,
+      "price": 54.72,
+      "ret_1d": -1.27,
       "ret_5d": null,
-      "ret_20d": 1.78,
+      "ret_20d": 1.16,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 0.19
+      "cs_zscore": -0.15
     },
     {
       "ticker": "XLK",
       "name": "Technology SPDR",
       "sector": "US Sector",
-      "price": 165.25,
-      "ret_1d": -0.63,
+      "price": 161.88,
+      "ret_1d": -2.04,
       "ret_5d": null,
-      "ret_20d": 7.33,
+      "ret_20d": 3.88,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 1.41
+      "cs_zscore": 0.61
     },
     {
       "ticker": "XLV",
       "name": "Healthcare SPDR",
       "sector": "US Sector",
-      "price": 180.7,
-      "ret_1d": -0.56,
+      "price": 178.97,
+      "ret_1d": -0.96,
       "ret_5d": null,
-      "ret_20d": 1.0,
+      "ret_20d": 0.13,
       "ret_60d": null,
       "vol_20d": null,
       "rsi_14": null,
-      "cs_zscore": 0.01
+      "cs_zscore": -0.43
     }
   ]
 }
